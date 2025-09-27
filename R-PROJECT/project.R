@@ -302,7 +302,6 @@ compare_models <- function(ts_train, ts_test) {
     "ETS" = ets(ts_train),
     "SNAIVE" = snaive
   )
-  
   results <- data.frame()
   for (name in names(models)) {
     if (name == "SNAIVE") {
